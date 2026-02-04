@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "947326041291",
+    "project_id": "appointments-app-dbf79",
+    "storage_bucket": "appointments-app-dbf79.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:947326041291:android:dbd9647c2b003f5b1e2f4e",
+        "android_client_info": {
+          "package_name": "com.example.appointmentapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBfdYpimZEdRq3y-l5lKz_vZbAFbOC2yTY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:947326041291:android:77ff2ceaff1b44a51e2f4e",
+        "android_client_info": {
+          "package_name": "com.example.appointments"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBfdYpimZEdRq3y-l5lKz_vZbAFbOC2yTY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

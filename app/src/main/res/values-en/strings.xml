@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+        <string name="app_name">AppointmentApp</string>
+        <string name="book_appointment">Book Appointment</string>
+        <string name="back">Back</string>
+        <string name="my_appointments">My Appointments</string>
+        <string name="save">Save Appointment</string>
+        <string name="cancel">Cancel Appointment</string>
+        <string name="edit">Edit Appointment</string>
+        <string name="provider">Provider</string>
+        <string name="date">Date</string>
+        <string name="time">Time</string>
+        <string name="notes">Notes</string>
+        <string name="changes">Save Changes</string>
+        <string name="summary">Summary</string>
+        <string name="profile">My Profile</string>
+        <string name="login">Login</string>
+        <string name="logout">Logout</string>
+        <string name="catalog">Service Catalog</string>
+        <string name="create_acc">Create Account</string>
+        <string name="service">Service</string>
+        <string name="name">First Name</string>
+        <string name="surname">Last Name</string>
+        <string name="date_birth">Date of birth (yyyy-MM-dd)</string>
+        <string name="number">Phone number</string>
+        <string name="save_profile">Save Profile</string>
+        <string name="sign_up">Sign up</string>
+        <string name="appointment_saved">Appointment saved.</string>
+        <string name="appointment_updated">Appointment updated.</string>
+        <string name="appointment_cancelled">Appointment cancelled.</string>
+        <string name="cancel_message">Are you sure you want to cancel this appointment?</string>
+        <string name="yes">Yes</string>
+        <string name="no">No</string>
+        <string name="cancel_failed">Cancellation failed.</string>
+        <string name="label_service">Service: %1$s</string>
+        <string name="label_provider">Provider: %1$s</string>
+        <string name="label_date">Date: %1$s</string>
+        <string name="label_time">Time: %1$s</string>
+        <string name="label_notes">Notes: %1$s</string>
+        <string name="label_cost">Cost: %.2f €</string>
+        <string name="filter_all">All</string>
+        <string name="filter_today">Today</string>
+        <string name="filter_week">This week</string>
+        <string name="filter_month">This month</string>
+        <string name="load_error">Failed to load appointments.</string>
+        <string name="error_past_appointment"> Appointment cannot be in the past.</string>
+        <string name="error_provider_not_available">Provider is not available on this day.</string>
+        <string name="error_double_appointment">There is already an appointment at this time.</string>
+        <string name="cat_all">All</string>
+        <string name="cat_health">Health</string>
+        <string name="cat_wellness">Wellness</string>
+        <string name="cat_education">Education</string>
+        <string name="login_success">Login successful!</string>
+        <string name="login_error">Error: %1$s</string>
+        <string name="appointment_save_error">Error while saving!</string>
+        <string name="profile_saved">Profile saved successfully!</string>
+        <string name="service_name">Service: %1$s</string>
+        <string name="service_category">Category: %1$s</string>
+        <string name="service_short_desc">Description: %1$s</string>
+        <string name="service_full_desc">Full Description: %1$s</string>
+        <string name="service_duration">Duration: %1$d minutes</string>
+        <string name="service_min_max_duration">Min: %1$d minutes | Max: %2$d minutes</string>
+        <string name="service_price">Cost: %.2f €</string>
+        <string name="fill_all_fields">Please fill in all fields.</string>
+        <string name="password_min_length">Password must be at least 6 characters.</string>
+        <string name="account_created">Account created!</string>
+        <string name="register_error">Error: %1$s</string>
+        <string name="label2_date">Date: %1$s %2$s</string>
+        <string name="provider_p10">Lefteris Papadimitriou</string>
+        <string name="provider_p2">Dr. Ioannou</string>
+        <string name="provider_p3">Dr. Stamatiou</string>
+        <string name="provider_p4">Maria Georgiou</string>
+        <string name="provider_p5">Helene Rapti</string>
+        <string name="provider_p6">Dimitris Nikolaou</string>
+        <string name="provider_p7">Ioanna Lamprou</string>
+        <string name="provider_p8">Nikos Stefanis</string>
+        <string name="provider_p9">Alexandros Kostantinou</string>
+        <string name="provider_p1">Dr. Papadopoulos</string>
+        <string name="service_general_checkup">General Checkup</string>
+        <string name="service_general_checkup_short">Routine medical checkup</string>
+        <string name="service_general_checkup_full">
+        The full medical checkup includes a comprehensive set of preventive examinations and medical evaluations
+        </string>
+        <string name="category_health">Health</string>
+        <string name="therapeutic_massage">Therapeutic Massage</string>
+        <string name="therapeutic_massage_short">Massage for relaxation and muscle relief.</string>
+        <string name="therapeutic_massage_full">It targets deeper tissues and muscle pain, using pressure to release knots.
+        </string>
+        <string name="category_wellness">Wellness</string>
+        <string name="yoga_classes">Yoga Classes</string>
+        <string name="yoga_classes_short">Group yoga classes for beginners and advanced.</string>
+        <string name="yoga_classes_full">Yoga classes combine exercises and meditation for strength, flexibility and relaxation, suitable for all levels.
+        </string>
+        <string name="computer_science_courses">Computer Science Courses</string>
+        <string name="computer_science_courses_short">Programming courses for beginners.</string>
+        <string name="computer_science_courses_full">Programming courses, with guided projects and simple examples to learn basic languages and problem-solving logic.
+        </string>
+        <string name="category_education">Education</string>
+
+</resources>

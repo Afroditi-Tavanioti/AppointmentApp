@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">AppointmentApp</string>
+    <string name="book_appointment">Κλείσε Ραντεβού </string>
+    <string name="back">Πίσω</string>
+    <string name="my_appointments">Τα Ραντεβού μου</string>
+    <string name="save">Αποθήκευση Ραντεβού</string>
+    <string name="cancel">Ακύρωση Ραντεβού</string>
+    <string name="edit">Επεξεργασία Ραντεβού</string>
+    <string name="provider">Πάροχος</string>
+    <string name="date">Ημερομηνία</string>
+    <string name="time">Ώρα</string>
+    <string name="notes">Σημειώσεις</string>
+    <string name="changes">Αποθήκευση Αλλαγών</string>
+    <string name="summary">Σύνοψη</string>
+    <string name="profile">Το Προφίλ μου</string>
+    <string name="login">Σύνδεση</string>
+    <string name="logout">Αποσύνδεση</string>
+    <string name="catalog">Κατάλογος Υπηρεσιών</string>
+    <string name="create_acc">Δημιουργία Λογαριασμού</string>
+    <string name="service">Υπηρεσία</string>
+    <string name="name">Όνομα</string>
+    <string name="surname">Επώνυμο</string>
+    <string name="date_birth">Ημερομηνία Γέννησης (yyyy-MM-dd)</string>
+    <string name="number">Τηλέφωνο</string>
+    <string name="save_profile">Αποθήκευση Προφιλ</string>
+    <string name="sign_up">Εγγραφή</string>
+    <string name="appointment_saved">Το ραντεβού αποθηκεύτηκε.</string>
+    <string name="appointment_updated">Το ραντεβού ενημερώθηκε.</string>
+    <string name="appointment_cancelled">Το ραντεβού ακυρώθηκε.</string>
+    <string name="cancel_message">Είσαι σίγουρος ότι θέλεις να ακυρώσεις αυτό το ραντεβού;</string>
+    <string name="yes">Ναι</string>
+    <string name="no">Όχι</string>
+    <string name="cancel_failed">Αποτυχία Ακύρωσης.</string>
+    <string name="label_service">Υπηρεσία: %1$s</string>
+    <string name="label_provider">Πάροχος: %1$s</string>
+    <string name="label_date">Ημερομηνία: %1$s</string>
+    <string name="label_time">Ώρα: %1$s</string>
+    <string name="label_notes">Σημειώσεις: %1$s</string>
+    <string name="label_cost">Κόστος: %.2f €</string>
+    <string name="filter_all">Όλα</string>
+    <string name="filter_today">Σήμερα</string>
+    <string name="filter_week">Αυτή την εβδομάδα</string>
+    <string name="filter_month">Αυτό τον μήνα</string>
+    <string name="load_error">Σφάλμα φόρτωσης ραντεβού</string>
+    <string name="error_past_appointment">Το ραντεβού δεν μπορεί να είναι στο παρελθόν.</string>
+    <string name="error_provider_not_available">Ο πάροχος δεν εργάζεται αυτή την ημέρα.</string>
+    <string name="error_double_appointment">Υπάρχει ήδη ραντεβού για αυτή την ώρα.</string>
+    <string name="cat_all">Όλες</string>
+    <string name="cat_health">Υγεία</string>
+    <string name="cat_wellness">Ευεξία</string>
+    <string name="cat_education">Εκπαίδευση</string>
+    <string name="login_success">Επιτυχής Σύνδεση!</string>
+    <string name="login_error">Σφάλμα: %1$s</string>
+    <string name="appointment_save_error">Σφάλμα κατά την αποθήκευση!</string>
+    <string name="profile_saved">Το προφίλ αποθηκεύτηκε!</string>
+    <string name="service_name">Ονομασία: %1$s</string>
+    <string name="service_category">Κατηγορία: %1$s</string>
+    <string name="service_short_desc">Επεξήγηση: %1$s</string>
+    <string name="service_full_desc">Πλήρης Επεξήγηση: %1$s</string>
+    <string name="service_duration">Διάρκεια: %1$d λεπτά</string>
+    <string name="service_min_max_duration">Ελάχιστη: %1$d λεπτά | Μέγιστη: %2$d λεπτά</string>
+    <string name="service_price">Κόστος: %.2f €</string>
+    <string name="fill_all_fields">Συμπλήρωσε όλα τα πεδία.</string>
+    <string name="password_min_length">Ο κωδικός πρέπει να έχει τουλάχιστον 6 χαρακτήρες.</string>
+    <string name="account_created">Ο λογαριασμός δημιουργήθηκε!</string>
+    <string name="register_error">Σφάλμα: %1$s</string>
+    <string name="label2_date">Ημερομηνία: %1$s %2$s</string>
+    <string name="provider_p10">Λευτέρης Παπαδημητρίου</string>
+    <string name="provider_p2">Δρ. Ιωάννου</string>
+    <string name="provider_p3">Δρ. Σταματίου</string>
+    <string name="provider_p4">Μαρία Γεωργίου</string>
+    <string name="provider_p5">Ελένη Ράπτη</string>
+    <string name="provider_p6">Δημήτρης Νικολάου</string>
+    <string name="provider_p7">Ιωάννα Λάμπρου</string>
+    <string name="provider_p8">Νίκος Στεφανής</string>
+    <string name="provider_p9">Αλέξανδρος Κωνσταντίνου</string>
+    <string name="provider_p1">Δρ. Παπαδόπουλος</string>
+    <string name="service_general_checkup">Γενικός Έλεγχος</string>
+    <string name="service_general_checkup_short">Τακτικός ιατρικός έλεγχος</string>
+    <string name="service_general_checkup_full">
+    Ο πλήρης ιατρικός έλεγχος περιλαμβάνει ένα ολοκληρωμένο σύνολο προληπτικών εξετάσεων και ιατρικών αξιολογήσεων
+    </string>
+    <string name="category_health">Υγεία</string>
+    <string name="therapeutic_massage">Θεραπευτικό Μασάζ</string>
+    <string name="therapeutic_massage_short">Μασάζ για χαλάρωση και ανακούφιση μυών.</string>
+    <string name="therapeutic_massage_full"> Στοχεύει σε βαθύτερους ιστούς και μυικό πόνο, χρησιμοποιώντας πίεση για να απελευθερώσει κόμπους.
+    </string>
+    <string name="category_wellness">Ευεξία</string>
+    <string name="yoga_classes">Μαθήματα Yoga</string>
+    <string name="yoga_classes_short">Ομαδικά μαθήματα yoga για αρχάριους και προχωρημένους.</string>
+    <string name="yoga_classes_full">Τα μαθήματα yoga συνδυάζουν ασκήσεις και διαλογισμό για ενδυνάμωση, ευλυγισία και χαλάρωση, κατάλληλα για όλα τα επίπεδα.
+    </string>
+    <string name="computer_science_courses">Μαθήματα Πληροφορικής</string>
+    <string name="computer_science_courses_short">Μαθήματα προγραμματισμού για αρχάριους.</string>
+    <string name="computer_science_courses_full">Μαθήματα προγραμματισμού, με καθοδηγούμενα projects και απλά παραδείγματα για να μάθετε βασικές γλώσσες και λογική επίλυσης προβλημάτων.
+    </string>
+    <string name="category_education">Εκπαίδευση</string>
+
+</resources>
